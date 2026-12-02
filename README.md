@@ -2,6 +2,8 @@
 
 A university Computer Graphics course project built with **React**, **Three.js**, **React Three Fiber**, **Drei**, **Postprocessing**, **Zustand**, and **Tailwind CSS** (plain JavaScript/JSX).
 
+**Live Demo:** https://solarx-interactive-3d-solar-system.vercel.app/
+
 > *Sizes and distances are scaled for visibility; this is an educational visualization, not a physically accurate model.*
 
 ---
